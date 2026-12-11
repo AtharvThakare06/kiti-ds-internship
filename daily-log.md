@@ -1,9 +1,4 @@
 # Day 1 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
-
-Today's Task: DS-M1-T01 – Setup & Your First Repository
-
-Please complete the following tasks today:
-
 1. Install Anaconda (Python 3.12 or newer) and verify the installation using:
    python --version
 
@@ -43,34 +38,7 @@ Please complete the following tasks today:
 12. Push all your work to GitHub with a meaningful commit message:
     day-01: setup, README and first notebook
 
-Submission Requirements:
-- GitHub repository link.
-- Completed Jupyter Notebook.
-- README.md and daily-log.md.
-- CRISP-DM explanation.
-- Setup screenshot.
-
-Important Instructions:
-- Maintain proper folder structure and file naming.
-- Write clean, organised and understandable code.
-- Do not copy-paste solutions without understanding them.
-- Update your daily-log.md with what you completed, challenges faced and questions.
-- Ask me if you face any technical issues.
-
-Submission Deadline: Today EoD.
-
-Today's Objective:
-By the end of the day, everyone should have a fully functional Python environment, JupyterLab setup and a properly organised GitHub internship repository.
-
-All the best! Let's start learning and building!
 # Day 2 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
-
-Today's Task: DS-M1-T02 – Variables, Data Types & Operators
-
-Today's objective is to understand how Python stores and manipulates data using variables, data types, operators and string methods.
-
-Please complete the following tasks:
-
 1. Introduction Card
    - Store your name, age, college, city and favourite subject in variables.
    - Print a neatly formatted introduction card using f-strings.
@@ -136,33 +104,90 @@ Please complete the following tasks:
 
     Write the Boolean expression and test it with four different input combinations.
 
-DELIVERABLES:
+# Day 3 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
 
-1. Create the following notebook:
-   month-1/week-1/day-02/python_basics.ipynb
+1. Grade Calculator
+   - Accept marks between 0 and 100.
+   - Assign grades based on the following criteria:
+     A+ : 90 and above
+     A  : 75–89
+     B  : 60–74
+     C  : 45–59
+     D  : 35–44
+     Fail: Below 35
+   - Reject invalid marks outside the 0–100 range.
 
-2. Complete all 10 exercises in the notebook.
+2. BMI Category
+   - Extend yesterday's BMI calculator.
+   - Display the BMI category:
+     Underweight: Below 18.5
+     Normal: 18.5–24.9
+     Overweight: 25–29.9
+     Obese: 30 and above.
 
-3. Give every exercise its own Markdown heading.
+3. Data–Science
+   - Print numbers from 1 to 50.
+   - For multiples of 3, print "Data".
+   - For multiples of 5, print "Science".
+   - For multiples of both, print "DataScience".
+   - Print the number otherwise.
 
-4. Add a new entry to daily-log.md describing today's work, challenges and questions.
+4. Multiplication Table
+   - Accept a number from the user.
+   - Print its multiplication table up to 12.
+   - Use properly aligned output.
 
-5. Push your updated work to your GitHub repository.
+5. Prime Numbers
+   - Print all prime numbers between 1 and 100.
+   - Display the total count of prime numbers.
+   - Use break to stop checking a number once a divisor is found.
+   - Expected prime count: 25.
 
-Commit Message:
-day-02: variables, data types and operators exercises
+6. Digit Operations
+   - Accept a number from the user.
+   - Using a while loop, calculate the sum of its digits.
+   - Also display the reverse of the number.
+   - Example: Input: 12345
+     Digit Sum: 15
+     Reverse: 54321
 
-IMPORTANT INSTRUCTIONS:
+7. Number Guessing Game
+   - Generate a random number between 1 and 100 using random.randint().
+   - Give the user a maximum of 7 attempts.
+   - Display "Too High" or "Too Low" hints.
+   - Display the number of attempts used.
 
-- Write clean and readable Python code.
-- Use meaningful variable names.
-- Add explanations wherever required.
-- Ensure all exercises execute without errors.
-- Do not copy solutions without understanding the logic.
+8. Star Pattern
+   - Print a centred star pyramid.
+   - Accept the pyramid height from the user.
+   - Test with height = 5.
 
-Submission Deadline: Today by 6:00 PM.
+9. Electricity Bill Calculator
+   Calculate electricity charges using the following slabs:
+   - First 100 units: ₹3 per unit.
+   - Units 101–300: ₹5 per unit.
+   - Above 300 units: ₹7.50 per unit.
+   - Fixed charge: ₹50.
 
-Today's Goal:
-Build a strong understanding of Python variables, data types, operators, string manipulation and basic calculations.
+   Calculate bills for:
+   - 75 units
+   - 250 units
+   - 420 units
 
-All the best! Keep learning and practising!
+   Display the slab-wise breakdown.
+
+10. ATM Simulator
+    Create a menu-driven ATM application using while True.
+
+    Menu:
+    1. Check Balance
+    2. Deposit
+    3. Withdraw
+    4. Exit
+
+    Requirements:
+    - Initial balance: ₹10,000.
+    - Allow deposits and withdrawals.
+    - Reject negative amounts.
+    - Prevent withdrawals exceeding the available balance.
+    - Continue displaying the menu until the user selects Exit.
