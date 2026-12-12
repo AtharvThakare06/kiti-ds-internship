@@ -191,3 +191,99 @@
     - Reject negative amounts.
     - Prevent withdrawals exceeding the available balance.
     - Continue displaying the menu until the user selects Exit.
+
+# Day 4 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
+
+1. List Basics
+   - Use the following list:
+     [42, 7, 19, 88, 7, 63, 25, 91, 7, 50]
+   - Find minimum, maximum, sum and average using loops (do not use min(), max() or sum()).
+   - Verify the results using Python built-in functions.
+   - Sort the list in ascending and descending order.
+   - Count how many times 7 appears.
+
+2. Remove Duplicates
+   - Remove duplicate elements from the same list while maintaining the original order.
+   - Explain why list(set(x)) does not guarantee the original order.
+
+3. Word Frequency Counter
+   - Create a paragraph containing approximately 80 words.
+   - Convert all words to lowercase and remove punctuation.
+   - Count the frequency of each word.
+   - Display the five most frequently occurring words.
+
+4. Skill Sets
+   Consider two batches with the following skills:
+
+   Batch A: python, excel, sql, tableau
+   Batch B: python, power bi, sql, statistics
+
+   Find:
+   - Common skills between both batches.
+   - Skills unique to Batch A.
+   - Skills unique to Batch B.
+   - All combined skills without duplicates.
+
+5. Tuples
+   - Store five cities as tuples containing:
+     (city_name, latitude, longitude)
+   - Unpack the tuples using a loop.
+   - Display each city's information.
+   - Explain why tuples are suitable for storing coordinates.
+
+6. Student Analytics
+   Create a list of 8 students.
+
+   Each student must have:
+   - Name
+   - City
+   - Marks in five subjects: Python, Statistics, SQL, Excel and Communication.
+
+   Perform the following analysis:
+   - Calculate each student's total marks and percentage.
+   - Identify the class topper.
+   - Calculate subject-wise averages.
+   - Identify students scoring below 40 in any subject.
+   - Count the number of students from each city.
+
+7. Dictionary Inversion
+   Convert the following dictionary:
+
+   {"Aarav": "Kalyan", "Diya": "Thane", "Kabir": "Kalyan"}
+
+   Into:
+
+   {"Kalyan": ["Aarav", "Kabir"], "Thane": ["Diya"]}
+
+   The solution should also work when multiple students belong to the same city.
+
+8. Inventory Management System
+   Create a product dictionary with at least 6 products.
+
+   Each product should contain:
+   - Product name
+   - Price
+   - Available quantity
+
+   Implement:
+   - Sell products by reducing stock quantity.
+   - Prevent selling more than the available quantity.
+   - Restock products.
+   - Calculate the total inventory stock value.
+   - Display products having a quantity below 20.
+
+9. Matrix Transpose
+   - Create a 3 × 4 matrix using nested lists.
+   - Transpose the matrix using loops.
+   - Perform the same operation using zip(*matrix).
+   - Display and compare both results.
+
+10. Real-World Data Structure Reflection
+
+    In a Markdown cell, provide one real-world data example for each:
+    - List
+    - Tuple
+    - Set
+    - Dictionary
+
+    Explain why that particular data structure is suitable for the example.
