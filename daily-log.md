@@ -287,3 +287,125 @@
     - Dictionary
 
     Explain why that particular data structure is suitable for the example.
+
+# Day 5 KITI client List & List of what i know and learn .
+
+1. Make a list what i know and learned
+   - Programming
+   - Data Science
+   - Data Collection
+   - Tools
+   - On Training & Internships
+3. KITI client List
+   - write a code to store and print Name of Client, Work of Client, Amount
+  
+# Day 6 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
+
+Today's Task: DS-M1-T06 – Week 1 Practical Assignment & Student Report Card Generator
+
+Today, you will apply your Python knowledge from the first four completed assignments and build a practical command-line application.
+
+There will be no mentor session or live review today. Complete the assignment independently and submit your GitHub repository for evaluation later.
+
+PART A: MINI PROJECT (STUDENT REPORT CARD GENERATOR)
+
+Project Title: Student Report Card Generator
+
+Create a menu-driven Python application to manage student academic records.
+
+PROJECT REQUIREMENTS:
+
+1. Student Data Management
+   - Store at least 10 student records.
+   - Each student must have:
+     - Student Name
+     - Roll Number
+     - Marks in five subjects
+   - Use a list of dictionaries to store student records.
+
+2. Application Menu
+
+   Create the following menu:
+
+   1. Add New Student
+   2. Show Student Report Card
+   3. Show Class Summary
+   4. Search Student by Name
+   5. Show Class Ranking
+   6. Exit
+
+3. Add New Student
+   - Accept student details and marks.
+   - Ensure roll numbers are unique.
+   - Validate marks between 0 and 100.
+   - Reject invalid inputs.
+
+4. Student Report Card
+   - Display marks in all five subjects.
+   - Calculate individual subject grades.
+   - Display Pass/Fail status for each subject.
+   - Passing marks: 35.
+   - Calculate total marks and percentage.
+   - Display overall grade and result.
+   - If a student fails in any subject, the overall result must be FAIL.
+
+5. Class Summary
+
+   Display:
+   - Total number of students.
+   - Class average percentage.
+   - Class topper.
+   - Subject-wise average marks.
+   - Highest score in each subject.
+   - Overall pass percentage.
+   - Grade distribution.
+
+6. Student Search
+   - Search students using their names.
+   - Support partial name matching.
+   - Search must be case-insensitive.
+   - Display all matching records.
+
+7. Class Ranking
+   - Rank students according to their total marks.
+   - Display rank, name, roll number and total marks.
+   - Display the highest-scoring student first.
+
+8. Code Organisation
+   - Organise the application into reusable functions.
+   - Use functions for calculations and grade assignment.
+   - Avoid repeating the same logic.
+   - Include a main() function.
+   - Use the if __name__ == "__main__": entry point.
+
+PART B: WEEK 1 WEEKLY REFLECTION
+
+Create a Markdown file named:
+
+month-1/week-1/weekly-reflection.md
+
+Answer the following questions in your own words:
+
+1. Learning Summary
+   - What did you learn during Week 1?
+   - Which Python concepts did you understand best?
+
+2. Technical Understanding
+   - Explain the difference between lists, tuples, sets and dictionaries.
+   - What is the difference between a function and a module?
+   - Why are functions important in programming?
+
+3. Challenges
+   - Which assignment or exercise was the most difficult?
+   - What technical problems did you face?
+   - How did you solve those problems?
+
+4. Practical Experience
+   - Which task helped you improve your programming logic the most?
+   - What did you learn while building the Student Report Card Generator?
+
+5. Self-Evaluation
+   - Rate your Python confidence from 1 to 10.
+   - What are your current weaknesses?
+   - What would you like to improve in the next week?
+
