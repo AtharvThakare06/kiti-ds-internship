@@ -14,3 +14,5 @@ Duration: 12 Weeks
 1. how to manage big data 
 2. Data Processing 
 3. how to use ML model on the data
+
+# Lear file handling & Exception

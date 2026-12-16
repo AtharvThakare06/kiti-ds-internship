@@ -1,0 +1,22 @@
+{
+  "total_revenue_by_category": {
+    "Electronics": 5139000.0,
+    "Furniture": 959500.0,
+    "Appliances": 854500.0,
+    "Accessories": 122900.0
+  },
+  "total_revenue_by_city": {
+    "Thane": 1089500.0,
+    "Nashik": 1897200.0,
+    "Mumbai": 1079000.0,
+    "Pune": 1811700.0,
+    "Nagpur": 1198500.0
+  },
+  "average_order_value_by_city": {
+    "Thane": 34046.88,
+    "Nashik": 49926.32,
+    "Mumbai": 49045.45,
+    "Pune": 44187.8,
+    "Nagpur": 44388.89
+  }
+}

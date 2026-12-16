@@ -1,3 +1,6 @@
+# KUMARINFOTECH
+DATA SCIENCE INTERNSHIP PROGRAMME
+
 # Day 1 of the Data Science Internship Programme at Kumar IT Training Institute (KITI).
 1. Install Anaconda (Python 3.12 or newer) and verify the installation using:
    python --version
@@ -408,4 +411,185 @@ Answer the following questions in your own words:
    - Rate your Python confidence from 1 to 10.
    - What are your current weaknesses?
    - What would you like to improve in the next week?
+
+# Day 07 - FILE HANDLING & EXCEPTIONS
+Task ID: DS-M1-T07
+Estimated Time: 6 Hours
+Submission Deadline: 6:00 PM
+
+OBJECTIVE:
+Learn how to read, write, and process text, CSV, and JSON files in Python. Practise handling invalid data and exceptions so your programs do not crash when unexpected input is encountered.
+
+--------------------------------------------------
+PART 1: CONCEPT LEARNING
+--------------------------------------------------
+
+Study the following Python concepts:
+
+1. File handling:
+   - open()
+   - Reading files using "r"
+   - Writing files using "w"
+   - Appending using "a"
+   - Using the with statement
+   - UTF-8 encoding
+
+2. CSV handling:
+   - Importing the csv module
+   - csv.reader()
+   - csv.DictReader()
+   - csv.writer()
+   - csv.DictWriter()
+
+3. JSON handling:
+   - Importing the json module
+   - json.load()
+   - json.dump()
+   - Working with Python dictionaries and lists
+
+4. Exception handling:
+   - try and except
+   - else and finally
+   - ValueError
+   - FileNotFoundError
+   - KeyError
+   - ZeroDivisionError
+
+Do not just copy examples. Run them and understand their output.
+
+--------------------------------------------------
+PART 2: PRACTICAL ASSIGNMENT
+--------------------------------------------------
+
+PROJECT: SALES DATA CLEANING SYSTEM
+
+Create a CSV file named sales_raw.csv containing approximately 200 sales records.
+
+Your dataset must have these columns:
+
+- order_id
+- date
+- product
+- category
+- quantity
+- unit_price
+- city
+
+Include some intentionally incorrect records:
+- Blank quantities
+- Text values in numeric fields
+- Negative prices
+- Missing values
+- Incorrect or incomplete records
+
+You can create the dataset manually or write a Python script to generate it.
+
+Now complete the following tasks:
+
+TASK 1: READ CSV DATA
+- Read sales_raw.csv using csv.DictReader.
+- Display the first five records.
+- Display the total number of records.
+
+TASK 2: VALIDATE AND CALCULATE REVENUE
+- Calculate revenue using quantity × unit_price.
+- Skip invalid records using try/except.
+- Maintain a list of rejected records.
+- Record each rejected row number and its rejection reason.
+
+TASK 3: GENERATE CLEAN FILES
+Create the following files:
+
+1. sales_clean.csv
+   - Store all valid records.
+
+2. sales_rejected.csv
+   - Store all invalid records.
+   - Include an additional column named "reason".
+
+TASK 4: GENERATE JSON SUMMARY
+Calculate:
+- Total revenue by category.
+- Total revenue by city.
+
+Save both summaries in summary.json using json.dump() with indent=2.
+
+TASK 5: CREATE A SAFE DIVISION FUNCTION
+
+Write a function:
+
+safe_divide(a, b)
+
+Requirements:
+- Return the result of a / b when the denominator is not zero.
+- Return None when the denominator is zero.
+- Log a warning when division by zero occurs.
+
+Use this function to calculate the average order value for each city.
+
+TASK 6: HANDLE MISSING FILES
+- Handle FileNotFoundError.
+- If sales_raw.csv does not exist, display a helpful message.
+- Do not display a Python stack trace to the user.
+
+TASK 7: CREATE A RUN LOG
+Every time your program executes, append a timestamped entry to run_log.txt.
+
+Use:
+datetime.now()
+
+TASK 8: CREATE A REUSABLE SCRIPT
+Convert your complete solution into:
+
+clean_sales.py
+
+The script must execute from the terminal using:
+
+python clean_sales.py
+
+Use functions to organise your code properly.
+
+--------------------------------------------------
+PART 3: JUPYTER NOTEBOOK
+--------------------------------------------------
+
+Create file_handling.ipynb.
+
+Demonstrate the following separately:
+
+1. Creating and reading a text file.
+2. Appending content to a text file.
+3. Reading a CSV file.
+4. Writing a CSV file.
+5. Reading and writing JSON.
+6. Handling FileNotFoundError.
+7. Handling ValueError.
+8. Handling division by zero.
+
+Include short explanations and outputs for each exercise.
+
+--------------------------------------------------
+PART 4: GITHUB SUBMISSION
+--------------------------------------------------
+
+Maintain the following folder structure:
+
+kiti-ds-internship/
+│
+├── README.md
+├── daily-log.md
+│
+└── month-1/
+    └── week-2/
+        └── day-01/
+            ├── clean_sales.py
+            ├── file_handling.ipynb
+            ├── sales_raw.csv
+            ├── sales_clean.csv
+            ├── sales_rejected.csv
+            ├── summary.json
+            └── run_log.txt
+
+Update your README.md and daily-log.md with your work.
+
 

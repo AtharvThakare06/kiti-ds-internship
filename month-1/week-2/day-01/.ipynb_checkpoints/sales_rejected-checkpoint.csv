@@ -1,0 +1,41 @@
+row_number,order_id,date,product,category,quantity,unit_price,city,reason
+6,ORD-1005,2026-12-14,Mixer Grinder,Appliances,,3500,Nagpur,Missing or blank value in 'quantity'
+11,ORD-1010,2026-12-06,Mixer Grinder,Appliances,five,3500,Nagpur,invalid literal for int() with base 10: 'five'
+16,ORD-1015,2026-12-14,Headphones,Accessories,5,-500,Mumbai,Invalid unit price: -500.0
+21,ORD-1020,2026-12-20,Washing Machine,Appliances,5,18000,,Missing or blank value in 'city'
+26,ORD-1025,2026-12-16,Office Chair,Furniture,,,,Missing or blank value in 'quantity'
+31,ORD-1030,2026-12-24,Office Chair,Furniture,,6500,Pune,Missing or blank value in 'quantity'
+36,ORD-1035,2026-12-21,Office Chair,Furniture,5,abc,Pune,could not convert string to float: 'abc'
+41,ORD-1040,2026-12-22,Wireless Mouse,Accessories,4,-500,Nashik,Invalid unit price: -500.0
+46,ORD-1045,2026-12-07,Wireless Mouse,Accessories,4,800,,Missing or blank value in 'city'
+51,ORD-1050,2026-12-26,Laptop,Electronics,,,,Missing or blank value in 'quantity'
+56,ORD-1055,2026-12-24,Washing Machine,Appliances,,18000,Pune,Missing or blank value in 'quantity'
+61,ORD-1060,2026-12-14,Laptop,Electronics,five,45000,Nagpur,invalid literal for int() with base 10: 'five'
+66,ORD-1065,2026-12-28,Laptop,Electronics,3,-500,Pune,Invalid unit price: -500.0
+71,ORD-1070,2026-12-22,Wireless Mouse,Accessories,2,800,,Missing or blank value in 'city'
+76,ORD-1075,2026-12-17,Mixer Grinder,Appliances,,,,Missing or blank value in 'quantity'
+81,ORD-1080,2026-12-20,Office Chair,Furniture,,6500,Nagpur,Missing or blank value in 'quantity'
+86,ORD-1085,2026-12-28,Smart TV,Electronics,4,abc,Thane,could not convert string to float: 'abc'
+91,ORD-1090,2026-12-12,Smart TV,Electronics,2,-500,Nashik,Invalid unit price: -500.0
+96,ORD-1095,2026-12-27,Study Table,Furniture,1,8500,,Missing or blank value in 'city'
+101,ORD-1100,2026-12-16,Study Table,Furniture,,,,Missing or blank value in 'quantity'
+106,ORD-1105,2026-12-16,Smart TV,Electronics,,32000,Nagpur,Missing or blank value in 'quantity'
+111,ORD-1110,2026-12-11,Smart TV,Electronics,five,32000,Nagpur,invalid literal for int() with base 10: 'five'
+116,ORD-1115,2026-12-19,Laptop,Electronics,3,-500,Nagpur,Invalid unit price: -500.0
+121,ORD-1120,2026-12-07,Smart TV,Electronics,5,32000,,Missing or blank value in 'city'
+126,ORD-1125,2026-12-07,Wireless Mouse,Accessories,,,,Missing or blank value in 'quantity'
+131,ORD-1130,2026-12-13,Office Chair,Furniture,,6500,Thane,Missing or blank value in 'quantity'
+136,ORD-1135,2026-12-26,Washing Machine,Appliances,2,abc,Mumbai,could not convert string to float: 'abc'
+141,ORD-1140,2026-12-03,Smart TV,Electronics,5,-500,Nagpur,Invalid unit price: -500.0
+146,ORD-1145,2026-12-04,Mixer Grinder,Appliances,3,3500,,Missing or blank value in 'city'
+151,ORD-1150,2026-12-12,Office Chair,Furniture,,,,Missing or blank value in 'quantity'
+156,ORD-1155,2026-12-25,Headphones,Accessories,,1500,Nagpur,Missing or blank value in 'quantity'
+161,ORD-1160,2026-12-01,Wireless Mouse,Accessories,five,800,Nagpur,invalid literal for int() with base 10: 'five'
+166,ORD-1165,2026-12-13,Wireless Mouse,Accessories,4,-500,Nagpur,Invalid unit price: -500.0
+171,ORD-1170,2026-12-17,Smart TV,Electronics,3,32000,,Missing or blank value in 'city'
+176,ORD-1175,2026-12-24,Laptop,Electronics,,,,Missing or blank value in 'quantity'
+181,ORD-1180,2026-12-25,Study Table,Furniture,,8500,Pune,Missing or blank value in 'quantity'
+186,ORD-1185,2026-12-23,Washing Machine,Appliances,4,abc,Nashik,could not convert string to float: 'abc'
+191,ORD-1190,2026-12-25,Smart TV,Electronics,3,-500,Nashik,Invalid unit price: -500.0
+196,ORD-1195,2026-12-23,Mixer Grinder,Appliances,3,3500,,Missing or blank value in 'city'
+201,ORD-1200,2026-12-04,Laptop,Electronics,,,,Missing or blank value in 'quantity'
