@@ -592,4 +592,239 @@ kiti-ds-internship/
 
 Update your README.md and daily-log.md with your work.
 
+# day 8 - Comprehensions, Modules & Object-Oriented Programming (OOP)
+
+Today's objective is to write cleaner Python code using comprehensions, organise code into reusable modules, understand virtual environments and implement object-oriented programming concepts.
+
+Complete the following tasks:
+
+PART A: PYTHON COMPREHENSIONS
+
+1. List Comprehension
+   - Generate squares of all even numbers between 1 and 30.
+   - Generate cubes of numbers from 1 to 10.
+   - Extract all numbers divisible by 5 from a list of 1–100.
+   - Create a list of numbers that are greater than 50 and divisible by 3.
+
+2. Set Comprehension
+   - Create a list of 10 email addresses belonging to different domains.
+   - Extract unique email domains using set comprehension.
+   - Display the total number of unique domains.
+
+3. Dictionary Comprehension
+   - Create a dictionary containing words and their lengths.
+   - Include only words having more than four characters.
+   - Create a dictionary of numbers and their squares from 1 to 15.
+   - Create a dictionary containing student names and their marks.
+
+4. Nested List Comprehension
+   Given:
+   [[1, 2], [3, 4, 5], [6]]
+
+   - Flatten the nested list into a single list.
+   - Create a new list containing only even numbers.
+   - Explain how nested list comprehensions work.
+
+5. Loop to Comprehension Conversion
+   - Select three loops from your previous assignments.
+   - Rewrite them using list, set or dictionary comprehensions.
+   - Compare readability between both approaches.
+
+PART B: VIRTUAL ENVIRONMENTS & MODULES
+
+6. Virtual Environment Setup
+
+   Create a dedicated virtual environment for your internship project.
+
+   Commands:
+
+   python -m venv .venv
+
+   Activate the environment according to your operating system.
+
+   Install the following packages:
+
+   pip install numpy pandas
+
+   Generate a requirements.txt file:
+
+   pip freeze > requirements.txt
+
+   Verify that the installed packages are listed correctly.
+
+7. Python Modules
+
+   - Create a Python module named utility.py.
+   - Add at least five reusable functions.
+   - Import these functions into another Python script.
+   - Demonstrate how Python imports and executes modules.
+   - Explain the purpose of __name__ == "__main__".
+
+PART C: OBJECT-ORIENTED PROGRAMMING
+
+8. Bank Account Class
+
+   Create a file named bank.py.
+
+   Implement a BankAccount class with:
+
+   Attributes:
+   - owner
+   - balance
+   - transaction history
+
+   Methods:
+   - deposit(amount)
+   - withdraw(amount)
+   - statement()
+   - __repr__()
+
+   Requirements:
+   - Reject negative deposits.
+   - Prevent withdrawals exceeding the available balance.
+   - Maintain transaction history.
+   - Display account information properly.
+
+9. Savings Account Using Inheritance
+
+   Create a SavingsAccount class that inherits from BankAccount.
+
+   Additional requirements:
+   - Add an add_interest() method.
+   - Set an annual interest rate of 3.5%.
+   - Allow a maximum of three withdrawals per month.
+   - Reset the withdrawal counter when a new month begins.
+   - Prevent withdrawals when the monthly limit is reached.
+
+10. Student Class
+
+    Create a Student class with:
+
+    Attributes:
+    - name
+    - roll_number
+    - marks (dictionary containing five subjects)
+
+    Methods:
+    - total()
+    - percentage()
+    - grade()
+    - is_pass()
+
+    Requirements:
+    - Calculate total marks and percentage.
+    - Assign grades using your previously created grade() function.
+    - Determine whether the student has passed all subjects.
+    - Create at least five student objects.
+    - Sort students by percentage using sorted() and key.
+
+PART D: PRODUCT & SHOPPING CART SYSTEM
+
+11. Create Product and Cart Classes.
+
+    Product class:
+    - Product ID
+    - Product name
+    - Price
+    - Available stock
+
+    Cart class:
+    - Store products and quantities.
+    - add()
+    - remove()
+    - subtotal()
+    - checkout(gst=0.18, coupon=None)
+
+    Requirements:
+    - Add multiple products to the cart.
+    - Prevent adding unavailable quantities.
+    - Remove products from the cart.
+    - Calculate subtotal.
+    - Apply 18% GST.
+    - Implement coupon code KITI10 for 10% discount.
+    - Maximum coupon discount should be ₹200.
+    - Display a final checkout invoice.
+
+PART E: CONCEPTUAL UNDERSTANDING
+
+12. Create a Markdown section in your notebook explaining:
+
+    - What is Object-Oriented Programming?
+    - What are classes and objects?
+    - What is self in Python?
+    - Why is __init__ used?
+    - Difference between instance attributes and class attributes.
+    - What is inheritance?
+    - Difference between normal loops and comprehensions.
+    - Why are virtual environments important?
+
+Write explanations in your own words with practical examples.
+
+PART F: GITHUB SUBMISSION
+
+Maintain the following project structure:
+
+kiti-ds-internship/
+│
+├── README.md
+├── daily-log.md
+├── requirements.txt
+│
+└── month-1/
+    └── week-2/
+        └── day-08/
+            ├── oop_and_comprehensions.ipynb
+            ├── bank.py
+            ├── cart.py
+            └── utility.py
+
+DELIVERABLES:
+
+1. Complete all 12 exercises.
+2. Create the Jupyter Notebook:
+   oop_and_comprehensions.ipynb
+3. Create bank.py containing BankAccount and SavingsAccount classes.
+4. Create cart.py containing Product and Cart classes.
+5. Create utility.py containing reusable functions.
+6. Add requirements.txt at the root of your repository.
+7. Update daily-log.md with:
+   - Work completed.
+   - Challenges faced.
+   - Concepts understood.
+   - Questions or doubts.
+8. Update README.md with your latest progress.
+9. Push all changes to your existing GitHub repository.
+
+Suggested Git Commit Message:
+
+task-08: comprehensions, modules and object oriented programming
+
+IMPORTANT INSTRUCTIONS:
+
+- Complete the assignment independently.
+- Do not copy-paste solutions without understanding them.
+- Use proper class and function naming conventions.
+- Follow Python PEP 8 coding standards.
+- Use meaningful variable names.
+- Implement proper input validation.
+- Avoid unnecessary code duplication.
+- Test every class and method independently.
+- Ensure all modules can be imported without errors.
+- Do not commit your virtual environment folder (.venv) to GitHub.
+- Only commit requirements.txt, source code and required deliverables.
+
+SUBMISSION DEADLINE: Today by 6:00 PM.
+
+TODAY'S GOAL:
+
+Understand how professional Python applications are structured using functions, modules, classes and objects.
+
+Focus on writing reusable, organised and maintainable code rather than simply completing the exercises.
+
+Your GitHub repository will be reviewed after submission.
+
+All the best, everyone!
+
+Keep learning, practising and building!
+
 
