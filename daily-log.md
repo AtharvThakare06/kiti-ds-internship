@@ -760,71 +760,181 @@ PART E: CONCEPTUAL UNDERSTANDING
 
 Write explanations in your own words with practical examples.
 
-PART F: GITHUB SUBMISSION
+# Day 08 - DS-M1-T09 – NumPy I: Arrays, Indexing & Vectorisation
 
-Maintain the following project structure:
+Today's objective is to learn how to create and manipulate NumPy arrays, perform indexing and slicing, understand views and copies, and explore why vectorised operations are significantly faster than normal Python loops.
 
-kiti-ds-internship/
-│
-├── README.md
-├── daily-log.md
-├── requirements.txt
-│
-└── month-1/
-    └── week-2/
-        └── day-08/
-            ├── oop_and_comprehensions.ipynb
-            ├── bank.py
-            ├── cart.py
-            └── utility.py
+Please complete the following tasks:
 
-DELIVERABLES:
+PART A: NUMPY ARRAY CREATION
 
-1. Complete all 12 exercises.
-2. Create the Jupyter Notebook:
-   oop_and_comprehensions.ipynb
-3. Create bank.py containing BankAccount and SavingsAccount classes.
-4. Create cart.py containing Product and Cart classes.
-5. Create utility.py containing reusable functions.
-6. Add requirements.txt at the root of your repository.
-7. Update daily-log.md with:
-   - Work completed.
-   - Challenges faced.
-   - Concepts understood.
-   - Questions or doubts.
-8. Update README.md with your latest progress.
-9. Push all changes to your existing GitHub repository.
+1. Create NumPy Arrays
 
-Suggested Git Commit Message:
+   Import NumPy:
 
-task-08: comprehensions, modules and object oriented programming
+   import numpy as np
 
-IMPORTANT INSTRUCTIONS:
+   Create the following arrays:
 
-- Complete the assignment independently.
-- Do not copy-paste solutions without understanding them.
-- Use proper class and function naming conventions.
-- Follow Python PEP 8 coding standards.
-- Use meaningful variable names.
-- Implement proper input validation.
-- Avoid unnecessary code duplication.
-- Test every class and method independently.
-- Ensure all modules can be imported without errors.
-- Do not commit your virtual environment folder (.venv) to GitHub.
-- Only commit requirements.txt, source code and required deliverables.
+   - A 1-D array containing numbers from 1 to 20.
+   - A 4×5 array filled with zeros.
+   - A 3×3 identity matrix.
+   - An array containing 10 evenly spaced numbers between 0 and 1.
+   - A 5×4 array of random integers between 1 and 100.
 
-SUBMISSION DEADLINE: Today by 6:00 PM.
+   For random numbers, use:
 
-TODAY'S GOAL:
+   rng = np.random.default_rng(42)
 
-Understand how professional Python applications are structured using functions, modules, classes and objects.
+   For every array, display:
 
-Focus on writing reusable, organised and maintainable code rather than simply completing the exercises.
+   - shape
+   - ndim
+   - dtype
+   - size
 
-Your GitHub repository will be reviewed after submission.
+   Understand what each of these properties represents.
 
-All the best, everyone!
+PART B: INDEXING & SLICING
 
-Keep learning, practising and building!
+2. NumPy Array Indexing
+
+   Create a 6×6 array containing numbers from 1 to 36.
+
+   Extract and display:
+
+   - The third row.
+   - The last column.
+   - The central 2×2 block.
+   - Every alternate row.
+   - All four corner elements.
+   - All elements divisible by 4.
+
+   Use NumPy indexing, slicing and boolean masking.
+
+   Explain how each operation works.
+
+PART C: RESHAPING & ARRAY MANIPULATION
+
+3. Reshaping Arrays
+
+   Create small NumPy arrays and demonstrate the following operations:
+
+   - reshape()
+   - flatten()
+   - ravel()
+   - transpose()
+   - np.concatenate()
+   - np.vstack()
+   - np.hstack()
+   - np.split()
+
+   Requirements:
+
+   - Demonstrate each operation with an example.
+   - Display the original and resulting arrays.
+   - Write one or two lines explaining what each operation does.
+   - Identify which operations return a view or a copy where applicable.
+
+PART D: VIEWS & COPIES
+
+4. Understanding Views and Copies
+
+   Create a NumPy array and extract a slice from it.
+
+   Perform the following:
+
+   - Modify an element in the sliced array.
+   - Display the original array after modification.
+   - Observe whether the original array changes.
+   - Create another slice using .copy().
+   - Modify the copied array.
+   - Verify that the original array remains unchanged.
+
+   Explain the difference between a view and a copy.
+
+PART E: PERFORMANCE & VECTORIZATION
+
+5. Python Loop vs List Comprehension vs NumPy
+
+   Create an array containing 1,000,000 random numbers.
+
+   Calculate the square of every number using three approaches:
+
+   A. Normal Python Loop
+      - Use a for loop.
+      - Store the squared values in a Python list.
+
+   B. List Comprehension
+      - Perform the same operation using list comprehension.
+
+   C. NumPy Vectorization
+      - Perform the same operation using NumPy array multiplication.
+
+   Measure the execution time of all three approaches.
+
+   You can use:
+
+   - time.perf_counter()
+   - %timeit (inside Jupyter Notebook)
+
+   Requirements:
+
+   - Use the same input data for all three approaches.
+   - Compare execution times.
+   - Display the results in a table.
+   - Calculate the speed-up achieved by NumPy compared to the normal Python loop.
+   - Explain why NumPy performs these operations faster.
+
+   Do not assume a fixed speed-up. Use your actual execution results.
+
+PART F: TEMPERATURE DATA ANALYSIS
+
+6. Mumbai Temperature Analysis
+
+   Simulate 365 daily temperature readings for Mumbai.
+
+   Use the following parameters:
+
+   - Mean temperature: 28°C
+   - Standard deviation: 3°C
+   - Number of readings: 365
+
+   Use:
+
+   rng.normal()
+
+   Perform the following analysis:
+
+   - Generate 365 temperature readings.
+   - Find the hottest temperature.
+   - Find the coldest temperature.
+   - Identify the day index of the hottest temperature using np.argmax().
+   - Identify the day index of the coldest temperature using np.argmin().
+   - Count how many days recorded temperatures above 32°C.
+   - Calculate the 7-day rolling average using np.convolve().
+
+   Display the results clearly.
+
+   Also explain how np.argmax(), np.argmin() and boolean masking work.
+
+PART G: CONCEPTUAL UNDERSTANDING
+
+7. Create a Markdown section in your notebook explaining(in your words):
+
+   - What is NumPy?
+   - What is an ndarray?
+   - Difference between Python lists and NumPy arrays.
+   - What are shape, ndim, dtype and size?
+   - What is vectorization?
+   - Why are NumPy operations faster than Python loops?
+   - What is array indexing and slicing?
+   - Difference between views and copies.
+   - Why do NumPy arrays generally use a single data type?
+   - What happens when you execute np.array([1, "2", 3.0])?
+
+   Write explanations in your own words with practical examples.
+
+
 
 
