@@ -1051,7 +1051,42 @@ Please complete the following 7 exercises:
    - Explain how matrix multiplication works.
    - Explain the dimensions and shapes involved.
 
+# day 11 - DS-M1-T11 – Introduction to Pandas
 
+Today's objective is to learn how to load datasets into Pandas and answer real-world questions using data selection, filtering and sorting.
 
+📌 Tasks to Complete:
+
+1. Pandas Basics
+   - Import Pandas and Seaborn.
+   - Load the tips dataset using sns.load_dataset("tips").
+   - Explore the dataset using head(), shape, info() and describe().
+   - Understand the difference between Series and DataFrame.
+
+2. Data Exploration
+   - Find the number of rows and columns.
+   - Identify the data type of each column.
+   - Calculate the average, minimum and maximum total bill.
+
+3. Data Manipulation
+   - Create a new column tip_pct = (tip / total_bill) * 100.
+   - Calculate the average tip percentage.
+   - Find the 10 bills with the highest tip percentage.
+   - Count bills for each day using value_counts().
+
+4. Filtering & Sorting
+   - Compare average bills for smokers and non-smokers using boolean filtering.
+   - List dinner bills above $30 for parties of 4 or more.
+   - Sort the filtered results by total bill.
+   - Calculate the combined share of Saturday and Sunday bills.
+
+5. Row & Column Selection
+   - Select rows 10–20 and the first three columns using iloc.
+   - Retrieve the same data using loc.
+   - Understand the difference between loc and iloc.
+
+6. CSV Export
+   - Save the filtered dinner bills from Task 4 into big_dinners.csv.
+   - Export without the DataFrame index.
 
 
