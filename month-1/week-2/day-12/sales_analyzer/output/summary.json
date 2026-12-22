@@ -1,104 +1,86 @@
 {
-  "data_quality": {
-    "source_file": "sales_2025.csv",
-    "total_rows": 2000,
-    "valid_orders": 1960,
-    "rejected_rows": 40,
-    "rejection_rate_pct": 2.0,
-    "rejection_reasons": {
-      "Non-positive quantity '-3'": 5,
-      "Non-positive quantity '0'": 5,
-      "Non-integer quantity 'abc'": 5,
-      "Invalid unit_price '-250.0'": 5,
-      "Missing unit_price": 5,
-      "Invalid date '2025-02-30'": 5,
-      "Missing city": 5,
-      "Missing category": 5
-    }
+  "total_rows": 2000,
+  "valid_orders": 1960,
+  "rejected_rows": 40,
+  "rejection_reasons": {
+    "day 30 must be in range 1..28 for month 2 in year 2025": 13,
+    "Quantity or price must be > 0": 20,
+    "Missing text field": 7
   },
-  "total_revenue": 22590289.0,
-  "average_order_value": 11525.66,
+  "total_revenue": 23052569.0,
+  "average_order_value": 11761.51,
   "best_month": {
-    "month": "Nov",
-    "revenue": 2114775.0
+    "month": "Apr",
+    "revenue": 2465148.0
   },
   "revenue_by_category": {
-    "Home Appliances": 9266450.0,
-    "Kitchen": 4771150.0,
-    "Fashion": 3819337.0,
-    "Electronics": 3452187.0,
-    "Groceries": 1281165.0
+    "Home Appliances": 9650300.0,
+    "Fashion": 4528620.0,
+    "Kitchen": 4453850.0,
+    "Electronics": 3199989.0,
+    "Groceries": 1219810.0
   },
   "revenue_by_city": {
-    "Bengaluru": 3326445.0,
-    "Pune": 3032125.0,
-    "Mumbai": 2950034.0,
-    "Nagpur": 2739153.0,
-    "Ahmedabad": 2706308.0,
-    "Nashik": 2647932.0,
-    "Thane": 2597561.0,
-    "Hyderabad": 2590731.0
+    "Mumbai": 3232156.0,
+    "Nashik": 3194686.0,
+    "Thane": 3121835.0,
+    "Ahmedabad": 2946710.0,
+    "Pune": 2761177.0,
+    "Bengaluru": 2643846.0,
+    "Nagpur": 2607842.0,
+    "Hyderabad": 2544317.0
   },
   "top_5_products": [
     {
       "product": "Air Cooler",
-      "revenue": 6112500.0
+      "revenue": 6885000.0
     },
     {
       "product": "Mixer Grinder",
-      "revenue": 2559600.0
-    },
-    {
-      "product": "Ceiling Fan",
-      "revenue": 2265200.0
+      "revenue": 2394000.0
     },
     {
       "product": "Running Shoes",
-      "revenue": 1830546.0
+      "revenue": 2107647.0
     },
     {
-      "product": "Bluetooth Speaker",
-      "revenue": 1781787.0
+      "product": "Ceiling Fan",
+      "revenue": 1892800.0
+    },
+    {
+      "product": "Denim Jeans",
+      "revenue": 1600857.0
     }
   ],
   "monthly_trend": {
-    "Jan": 1633508.0,
-    "Feb": 1834341.0,
-    "Mar": 1803295.0,
-    "Apr": 2070258.0,
-    "May": 1832134.0,
-    "Jun": 2080907.0,
-    "Jul": 1873799.0,
-    "Aug": 1826050.0,
-    "Sep": 1840021.0,
-    "Oct": 1627162.0,
-    "Nov": 2114775.0,
-    "Dec": 2054039.0
+    "Jan": 2033124.0,
+    "Feb": 1828932.0,
+    "Mar": 1646554.0,
+    "Apr": 2465148.0,
+    "May": 1730748.0,
+    "Jun": 1818444.0,
+    "Jul": 1763692.0,
+    "Aug": 1858935.0,
+    "Sep": 2016522.0,
+    "Oct": 1653150.0,
+    "Nov": 2012936.0,
+    "Dec": 2224384.0
   },
-  "pandas_verification": {
-    "available": true,
-    "all_matched": true,
-    "checks": {
-      "valid_orders": {
-        "analyzer": 1960,
-        "pandas": 1960,
-        "match": true
-      },
-      "total_revenue": {
-        "analyzer": 22590289.0,
-        "pandas": 22590289.0,
-        "match": true
-      },
-      "average_order_value": {
-        "analyzer": 11525.66,
-        "pandas": 11525.66,
-        "match": true
-      },
-      "best_month_revenue": {
-        "analyzer": 2114775.0,
-        "pandas": 2114775.0,
-        "match": true
-      }
+  "pandas_check": {
+    "total_revenue": {
+      "analyzer": 23052569.0,
+      "pandas": 23052569.0,
+      "match": true
+    },
+    "average_order_value": {
+      "analyzer": 11761.51,
+      "pandas": 11761.51,
+      "match": true
+    },
+    "best_month": {
+      "analyzer": "Apr",
+      "pandas": "Apr",
+      "match": true
     }
   }
 }

@@ -1,7 +1,5 @@
 import numpy as np
-
 MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-
 
 class SalesReport:
     def __init__(self, records):
