@@ -1,0 +1,104 @@
+{
+  "data_quality": {
+    "source_file": "sales_2025.csv",
+    "total_rows": 2000,
+    "valid_orders": 1960,
+    "rejected_rows": 40,
+    "rejection_rate_pct": 2.0,
+    "rejection_reasons": {
+      "Non-positive quantity '-3'": 5,
+      "Non-positive quantity '0'": 5,
+      "Non-integer quantity 'abc'": 5,
+      "Invalid unit_price '-250.0'": 5,
+      "Missing unit_price": 5,
+      "Invalid date '2025-02-30'": 5,
+      "Missing city": 5,
+      "Missing category": 5
+    }
+  },
+  "total_revenue": 22590289.0,
+  "average_order_value": 11525.66,
+  "best_month": {
+    "month": "Nov",
+    "revenue": 2114775.0
+  },
+  "revenue_by_category": {
+    "Home Appliances": 9266450.0,
+    "Kitchen": 4771150.0,
+    "Fashion": 3819337.0,
+    "Electronics": 3452187.0,
+    "Groceries": 1281165.0
+  },
+  "revenue_by_city": {
+    "Bengaluru": 3326445.0,
+    "Pune": 3032125.0,
+    "Mumbai": 2950034.0,
+    "Nagpur": 2739153.0,
+    "Ahmedabad": 2706308.0,
+    "Nashik": 2647932.0,
+    "Thane": 2597561.0,
+    "Hyderabad": 2590731.0
+  },
+  "top_5_products": [
+    {
+      "product": "Air Cooler",
+      "revenue": 6112500.0
+    },
+    {
+      "product": "Mixer Grinder",
+      "revenue": 2559600.0
+    },
+    {
+      "product": "Ceiling Fan",
+      "revenue": 2265200.0
+    },
+    {
+      "product": "Running Shoes",
+      "revenue": 1830546.0
+    },
+    {
+      "product": "Bluetooth Speaker",
+      "revenue": 1781787.0
+    }
+  ],
+  "monthly_trend": {
+    "Jan": 1633508.0,
+    "Feb": 1834341.0,
+    "Mar": 1803295.0,
+    "Apr": 2070258.0,
+    "May": 1832134.0,
+    "Jun": 2080907.0,
+    "Jul": 1873799.0,
+    "Aug": 1826050.0,
+    "Sep": 1840021.0,
+    "Oct": 1627162.0,
+    "Nov": 2114775.0,
+    "Dec": 2054039.0
+  },
+  "pandas_verification": {
+    "available": true,
+    "all_matched": true,
+    "checks": {
+      "valid_orders": {
+        "analyzer": 1960,
+        "pandas": 1960,
+        "match": true
+      },
+      "total_revenue": {
+        "analyzer": 22590289.0,
+        "pandas": 22590289.0,
+        "match": true
+      },
+      "average_order_value": {
+        "analyzer": 11525.66,
+        "pandas": 11525.66,
+        "match": true
+      },
+      "best_month_revenue": {
+        "analyzer": 2114775.0,
+        "pandas": 2114775.0,
+        "match": true
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+==================================================
+         RETAIL SALES ANALYZER REPORT (2025)
+==================================================
+Total Rows Read:       2000
+Valid Orders:          1960
+Rejected Rows:         40 (2.00%)
+
+--- Key Revenue Metrics ---
+Total Revenue:         Rs.22,590,289.00
+Average Order Value:   Rs.11,525.66
+Best Month:            Nov (Rs.2,114,775.00)
+
+--- Revenue by Category ---
+  Home Appliances    Rs.9,266,450.00
+  Kitchen            Rs.4,771,150.00
+  Fashion            Rs.3,819,337.00
+  Electronics        Rs.3,452,187.00
+  Groceries          Rs.1,281,165.00
+
+--- Revenue by City ---
+  Bengaluru          Rs.3,326,445.00
+  Pune               Rs.3,032,125.00
+  Mumbai             Rs.2,950,034.00
+  Nagpur             Rs.2,739,153.00
+  Ahmedabad          Rs.2,706,308.00
+  Nashik             Rs.2,647,932.00
+  Thane              Rs.2,597,561.00
+  Hyderabad          Rs.2,590,731.00
+
+--- Top 5 Products ---
+  1. Air Cooler           Rs.6,112,500.00
+  2. Mixer Grinder        Rs.2,559,600.00
+  3. Ceiling Fan          Rs.2,265,200.00
+  4. Running Shoes        Rs.1,830,546.00
+  5. Bluetooth Speaker    Rs.1,781,787.00
+
+--- Monthly Revenue Trend ---
+  Jan   Rs.1,633,508.00
+  Feb   Rs.1,834,341.00
+  Mar   Rs.1,803,295.00
+  Apr   Rs.2,070,258.00
+  May   Rs.1,832,134.00
+  Jun   Rs.2,080,907.00
+  Jul   Rs.1,873,799.00
+  Aug   Rs.1,826,050.00
+  Sep   Rs.1,840,021.00
+  Oct   Rs.1,627,162.00
+  Nov   Rs.2,114,775.00
+  Dec   Rs.2,054,039.00
+
+--- Rejection Reasons Breakdown ---
+   5x  Non-positive quantity '-3'
+   5x  Non-positive quantity '0'
+   5x  Non-integer quantity 'abc'
+   5x  Invalid unit_price '-250.0'
+   5x  Missing unit_price
+   5x  Invalid date '2025-02-30'
+   5x  Missing city
+   5x  Missing category
+
+--- Bonus: Pandas Verification ---
+  [MATCH] valid_orders           Analyzer=1960 | Pandas=1960
+  [MATCH] total_revenue          Analyzer=22590289.0 | Pandas=22590289.0
+  [MATCH] average_order_value    Analyzer=11525.66 | Pandas=11525.66
+  [MATCH] best_month_revenue     Analyzer=2114775.0 | Pandas=2114775.0
+==================================================
