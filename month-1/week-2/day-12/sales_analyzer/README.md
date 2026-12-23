@@ -43,4 +43,4 @@ sales_analyzer/
 
 ## Sample Output
 
-(Paste your terminal output from `python main.py
+Paste your terminal output from `python main.py

@@ -1089,4 +1089,137 @@ Today's objective is to learn how to load datasets into Pandas and answer real-w
    - Save the filtered dinner bills from Task 4 into big_dinners.csv.
    - Export without the DataFrame index.
 
+# Day 12 - DS-M1-T12 – Week 2 Review: Retail Sales Analyzer
+
+🎯 OBJECTIVE:
+Build a Python package that analyses one year of retail sales data using file handling, exception handling, NumPy, Pandas basics and Object-Oriented Programming.
+
+PART A: WEEK 2 CONCEPT SELF-REVIEW
+
+Revise the following topics and write short answers with examples in a separate section of your project README:
+
+1. Difference between file modes "w" and "a".
+2. Why should bare except: be avoided?
+3. For x = np.arange(12).reshape(3, 4), identify the shapes of x.sum(axis=0) and x.sum(axis=1).
+4. What does df.loc[df["city"] == "Pune", "sales"].mean() return?
+5. Rewrite a loop that filters odd numbers and multiplies them by 3 using a list comprehension.
+6. Why are NumPy operations generally faster than equivalent Python loops?
+
+PART B: MINI-PROJECT – RETAIL SALES ANALYZER
+
+Build the following project:
+
+week-2/saturday/sales_analyzer/
+
+1. DATA GENERATION
+   - Create a data/ folder.
+   - Generate sales_2025.csv using NumPy.
+   - Generate 2,000 orders covering 12 months.
+   - Include 5 product categories and 8 cities.
+   - Generate quantities between 1 and 10.
+   - Use realistic prices for each category.
+   - Use a seeded random generator.
+   - Intentionally inject approximately 2% invalid rows.
+
+2. DATA LOADER – loader.py
+   - Create a function to read the CSV file.
+   - Validate each row.
+   - Separate valid records and rejected records.
+   - Maintain rejection reasons for invalid rows.
+   - Reuse your file-handling and exception-handling concepts.
+
+3. SALES REPORT – report.py
+   Create a SalesReport class that accepts clean records and provides these methods:
+
+   - total_revenue()
+   - revenue_by(field)
+   - top_products(n)
+   - monthly_trend()
+   - best_month()
+   - average_order_value()
+
+   Note: monthly_trend() must return a NumPy array containing 12 monthly values.
+
+4. MAIN PROGRAM – main.py
+   - Run the complete analysis.
+   - Generate output/summary.json.
+   - Generate a readable output/report.txt.
+   - Display important sales statistics in the terminal.
+
+5. DOCUMENTATION – README.md
+   - Explain the project structure.
+   - Provide installation and execution instructions.
+   - Explain the analysis methods.
+   - Include sample output.
+   - Add your Week 2 concept self-review answers.
+
+6. BONUS (+2 marks within the 50-mark cap)
+   - Load the same CSV using Pandas.
+   - Verify that at least three calculated results match your analyzer's output.
+# Day 13 : DS-M1-T13 – Pandas Manipulation: GroupBy, Apply & Pivot Tables
+
+Today's objective is to summarise data the way business teams ask for it: by category, by region and by month, using groupby, pivot tables, binning and date handling in Pandas.
+
+DATASET:
+Sample Superstore ("Sample - Superstore" from Tableau sample data, also available on Kaggle).
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Split-apply-combine: df.groupby("Region")["Sales"].sum()
+- Named aggregations: .agg(total_sales=("Sales", "sum"), orders=("Order ID", "nunique"))
+- pd.pivot_table(..., values, index, columns, aggfunc, margins=True)
+- New and conditional columns: np.where, pd.cut, pd.qcut
+- value_counts(normalize=True), nlargest and nsmallest
+- Dates: pd.to_datetime, .dt.year, .dt.month_name(), .dt.dayofweek
+- Prefer vectorised operations. Use apply() only when necessary.
+
+Please answer the following 12 business questions:
+
+1. Overall Performance
+   - Calculate total sales, total profit and overall profit margin.
+
+2. Regional Performance
+   - Calculate sales and profit by region.
+   - Identify the region with the best profit margin.
+
+3. Products
+   - Find the top 10 products by sales.
+   - Find the 10 products with the biggest losses.
+
+4. Category Analysis
+   - Calculate sales by category and sub-category.
+   - Display the result as a sorted table.
+
+5. Loss-Making Sub-Categories
+   - Identify sub-categories that lose money.
+   - Is discounting the cause? Compare the average discount of profitable and loss-making orders.
+
+6. Discount Bands
+   - Bin Discount into: No discount, 1–20%, 21–40% and above 40%.
+   - Show the average profit for each bin.
+
+7. Monthly Trend
+   - Calculate the monthly sales trend across all years.
+   - Identify which month is usually the strongest.
+
+8. Year-over-Year Growth
+   - Calculate year-over-year sales growth (%) by category.
+
+9. Top Customers
+   - Find the top 5 customers by profit.
+   - Display their order counts.
+
+10. Pivot Table
+   - Create a pivot table of profit by sub-category (rows) and region (columns).
+   - Include totals using margins=True.
+
+11. Shipping Analysis
+   - Calculate average shipping days (Ship Date – Order Date) by ship mode.
+
+12. Your Own Question
+   - Write one additional question a store manager would ask and answer it using the data.
+
+REQUIREMENT FOR EVERY QUESTION:
+- Code
+- Result table
+- A one-sentence business takeaway (must be specific and useful, not "sales are high")
 
