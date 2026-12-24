@@ -1223,3 +1223,64 @@ REQUIREMENT FOR EVERY QUESTION:
 - Result table
 - A one-sentence business takeaway (must be specific and useful, not "sales are high")
 
+# Day 14 : DS-M1-T14 – Data Cleaning: Missing Values, Types, Duplicates & Outliers
+
+Today's objective is to turn a messy dataset into an analysis-ready one, and to document every cleaning decision with a reason.
+
+DATASET:
+Titanic – train.csv (Kaggle "Titanic – Machine Learning from Disaster"), or sns.load_dataset("titanic").
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Missing values: df.isna().sum(), df.isna().mean(). Fixes: drop, fill with median or mode, fill by group, add an "is_missing" flag.
+- Wrong data types: df.dtypes, pd.to_numeric(errors="coerce"), pd.to_datetime, astype("category").
+- Duplicates: df.duplicated().sum(), drop_duplicates() (decide which columns define a duplicate first).
+- Inconsistent text: .str.strip().str.lower(), replace using a mapping.
+- Outliers: describe(), box plots and the IQR rule.
+  IQR = Q3 − Q1. Values below Q1 − 1.5 × IQR or above Q3 + 1.5 × IQR are potential outliers. Investigate first, then cap, transform or remove, with a reason.
+- Missing data is information. Cabin is missing for about 77% of passengers, mostly in 3rd class, so a has_cabin flag can be more useful than dropping the column.
+
+Please complete the following 9 tasks:
+
+1. Profile the Data
+   - Display shape and data types.
+   - Display missing values (count and percentage).
+   - Display unique values per column.
+   - Check for duplicates.
+
+2. Age (about 20% missing)
+   - Compare three strategies:
+     A. Overall median.
+     B. Median by Pclass and Sex.
+     C. Median by the title extracted from Name (Mr, Mrs, Miss, Master).
+   - Pick one strategy and justify it with numbers.
+
+3. Embarked (2 missing)
+   - Fill the missing values with the mode.
+   - Explain why this is reasonable here.
+
+4. Cabin
+   - Create has_cabin.
+   - Create deck (first letter of Cabin).
+   - Drop the raw Cabin column.
+
+5. Fare Outliers
+   - Detect outliers using the IQR rule.
+   - Look at the extreme rows. Are they errors?
+   - Decide what to do and explain your decision.
+
+6. Feature Creation
+   - Create family_size = SibSp + Parch + 1.
+   - Create is_alone.
+   - Extract title from Name and group rare titles as "Rare".
+
+7. Data Types
+   - Convert Sex, Embarked and Pclass to the category type.
+
+8. Cleaning Log
+   - Create a Markdown table with: step, columns affected, rows affected, reason.
+   - Save the cleaned dataset as titanic_clean.csv.
+
+9. Reusable Function
+   - Write clean_titanic(df) -> pd.DataFrame that performs every step above.
+   - Tomorrow's analysis will reuse it, so the function must reproduce your titanic_clean.csv.
+
