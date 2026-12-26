@@ -1284,3 +1284,60 @@ Please complete the following 9 tasks:
    - Write clean_titanic(df) -> pd.DataFrame that performs every step above.
    - Tomorrow's analysis will reuse it, so the function must reproduce your titanic_clean.csv.
 
+# Day 15 : DS-M1-T15 – Combining & Reshaping Data: Merge, Concat, Melt & Time Series
+
+Today's objective is to join several related tables into one analysis table, reshape data between wide and long formats, and summarise it over time.
+
+DATASET:
+Brazilian E-Commerce Public Dataset by Olist (Kaggle). About 45 MB across 9 CSV files.
+Tables used today: orders, order_items, customers, products, order_payments and product_category_name_translation.
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Merge: orders.merge(customers, on="customer_id", how="left", validate="many_to_one")
+- Join types: inner (only matching rows), left (keep every left row), right (rarely used), outer (everything; use indicator=True to find unmatched records).
+- Always check row counts before and after a merge. If a left join increases the row count, the right table has duplicate keys. validate= will catch this.
+- Aggregate before you merge (for example, payments have several rows per order).
+- pd.concat stacks tables. melt turns wide data into long data. pivot does the reverse.
+- Time series: df.resample("M")["revenue"].sum() gives monthly totals. .rolling(3).mean() gives a 3-month moving average.
+
+Please complete the following 9 tasks:
+
+1. Load and Inspect the Tables
+   - Load all six tables.
+   - For each table, print the shape, the primary key, and whether that key is unique.
+
+2. Relationship Diagram
+   - Draw (by hand or in draw.io) a simple diagram showing how the tables connect.
+   - Add the image to your notebook.
+
+3. Order-Level Table
+   - Build one order_level table: orders + customers (left join) + total payment per order.
+   - Aggregate payments first, then merge.
+   - Verify that the row count equals the number of orders.
+
+4. Item-Level Table
+   - Build an item_level table: order items + products + English category names.
+
+5. Unmatched Records
+   - Use an outer merge with indicator=True.
+   - Find orders that have no payment record, or payments that have no order.
+
+6. Dates and Delivery
+   - Convert the timestamp columns to datetime.
+   - Calculate delivery_days.
+   - Calculate is_late (delivered after the estimated date).
+
+7. Time Series
+   - Using resample, show monthly orders and monthly revenue.
+   - Add a 3-month rolling average.
+
+8. Top Lists
+   - Find the top 10 product categories by revenue.
+   - Find the top 10 states by number of orders.
+
+9. Reshaping
+   - Build a wide table of monthly revenue for the top-5 categories.
+   - Melt it into long format.
+
+
+
