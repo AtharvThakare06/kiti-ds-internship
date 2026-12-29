@@ -1339,5 +1339,113 @@ Please complete the following 9 tasks:
    - Build a wide table of monthly revenue for the top-5 categories.
    - Melt it into long format.
 
+# Day 16 : DS-M1-T16 – Visualisation with Matplotlib: Choosing the Right Chart
 
+Today's objective is to build clear, honest, well-labelled charts with Matplotlib, and to choose the right chart for each question.
 
+DATASET:
+Sample Superstore (the same dataset used in Day 13).
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Pick the chart from the question:
+  - Change over time → line chart
+  - Compare categories → bar chart (horizontal when the labels are long)
+  - Distribution of a variable → histogram or box plot
+  - Relationship between two numeric variables → scatter plot
+  - Share of a whole → stacked bar, or a pie chart with at most 4–5 slices
+- Matplotlib object-oriented API: fig, ax = plt.subplots(figsize=(9, 4))
+- Rules for honest charts:
+  - Bar charts start at zero.
+  - Label the axes with units.
+  - Use one highlight colour for your main point and grey for the rest.
+  - Write a title that states the insight, not just the topic. "West leads sales; Central lags on profit" is better than "Sales by region".
+
+Please complete the following 7 charts:
+
+1. Line Chart
+   - Plot monthly sales.
+   - Overlay a 3-month rolling average.
+
+2. Horizontal Bar Chart
+   - Plot profit by sub-category, sorted.
+   - Show loss-making bars in red and the rest in grey.
+
+3. Histogram
+   - Plot order Sales.
+   - Try both a log scale and normal bins.
+   - Explain which is better.
+
+4. Scatter Plot
+   - Plot Discount against Profit.
+   - Colour the points by category.
+   - Write your observation.
+
+5. Grouped Bar Chart
+   - Plot sales by region for each category.
+
+6. 2×2 Dashboard
+   - Use plt.subplots(2, 2) to combine four charts.
+   - Add one overall title.
+
+7. Bad Chart vs Good Chart
+   - Recreate one bad chart (a 3-D pie, a truncated axis or a rainbow palette).
+   - Then create the corrected version.
+   - Explain what was misleading.
+
+# Day 17 : DS-M1-T17 – Seaborn & Data Storytelling
+
+Today's objective is to use Seaborn for fast statistical visualisation, and to arrange charts into a story that leads to a conclusion.
+
+DATASET:
+Your cleaned Titanic data from Day 14 (use your clean_titanic() function from cleaning.py).
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Seaborn works directly with DataFrames: sns.set_theme(style="whitegrid")
+- Useful plots: histplot (with kde and hue), barplot (shows mean with a 95% confidence interval), boxplot, countplot, heatmap.
+- Univariate → bivariate → multivariate: look at one variable first, then pairs, then pairs split by a third variable (hue, col or row).
+- sns.catplot and sns.relplot create small multiples automatically.
+- Storytelling structure:
+  1. Start with the question.
+  2. Show the big picture.
+  3. Zoom in on the drivers.
+  4. Finish with what to do about it.
+  Every chart must move the story forward.
+
+Please complete the following 6 tasks:
+
+1. DistributionsX
+   - Age: histogram with KDE.
+   - Fare: box plot by class.
+   - Survival counts: count plot.
+
+2. Survival Drivers
+   - Show survival rate by sex, class, embarkation port, is_alone and title.
+   - Use bar plots with confidence intervals.
+
+3. Interaction
+   - Show survival by class and sex together using catplot with col=.
+   - What does it reveal that the single-variable charts did not?
+
+4. Age Effect
+   - Create age bands using pd.cut (Child, Teen, Adult, Senior).
+   - Show survival rate by age band, split by sex.
+
+5. Correlation Heatmap
+   - Plot the correlation of the numeric and encoded features.
+   - Write one sentence about the strongest relationships.
+
+6. The Story
+   - Choose your five best charts.
+   - Write a short narrative (200–300 words) titled "Who survived the Titanic, and why?"
+   - Include a chart-by-chart flow and a conclusion.
+
+DELIVERABLES:
+1. Create the following Jupyter Notebook:
+   month-1/week-3/day-17/titanic_visual_story.ipynb (with the narrative section)
+2. Give every task its own Markdown heading, and follow each chart with a specific observation.
+3. Restart & Run All before submitting.
+4. Add a new entry to daily-log.md describing:
+   - What you completed today.
+   - Challenges faced.
+   - Questions or doubts.
+5. Push your updated work to your GitHub repository.
