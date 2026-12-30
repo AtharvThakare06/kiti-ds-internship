@@ -16,3 +16,5 @@ Duration: 12 Weeks
 3. how to use ML model on the data
 
 # Lear file handling & Exception
+
+# completed week 3

@@ -1439,13 +1439,43 @@ Please complete the following 6 tasks:
    - Write a short narrative (200–300 words) titled "Who survived the Titanic, and why?"
    - Include a chart-by-chart flow and a conclusion.
 
-DELIVERABLES:
-1. Create the following Jupyter Notebook:
-   month-1/week-3/day-17/titanic_visual_story.ipynb (with the narrative section)
-2. Give every task its own Markdown heading, and follow each chart with a specific observation.
-3. Restart & Run All before submitting.
-4. Add a new entry to daily-log.md describing:
-   - What you completed today.
-   - Challenges faced.
-   - Questions or doubts.
-5. Push your updated work to your GitHub repository.
+# Day 18 : DS-M1-T18 – Week 3 Review: Quiz & Full EDA Report
+
+OBJECTIVE:
+Demonstrate everything you learned in Week 3 (groupby, merges, data cleaning, Matplotlib and Seaborn) by writing a complete Exploratory Data Analysis (EDA) report on a new dataset.
+
+PART A: QUIZ (20 MARKS)
+A closed-book quiz of 10 multiple-choice and 5 short-answer questions covering groupby, merges, missing-value strategies, outliers, chart selection and Seaborn.
+Practise with these questions first:
+1. A left join of 1,000 orders onto a customer table returns 1,180 rows. What happened, and how do you prevent it?
+2. When is filling missing values with the median better than the mean?
+3. Which chart would you use to compare the distribution of salaries across five departments?
+4. What is the difference between df.groupby("a")["b"].transform("mean") and .agg("mean")?
+5. The IQR rule flags 6% of orders as outliers. Should you remove them? What would you check first?
+
+PART B: MINI-PROJECT – EDA REPORT ON A NEW DATASET (30 MARKS)
+Pick ONE dataset you have not used yet (from Kaggle):
+- Students Performance in Exams – what drives student scores
+- Netflix Movies and TV Shows – how Netflix's catalogue has changed
+- Zomato Bangalore Restaurants – what makes a restaurant highly rated
+
+Create: month-1/week-3/saturday/eda_report.ipynb
+
+Use this structure:
+1. INTRODUCTION
+   - Dataset source, size and columns.
+   - Three questions you will answer.
+2. DATA QUALITY AND CLEANING
+   - Profiling.
+   - The decisions you took.
+   - A cleaning log.
+3. UNIVARIATE ANALYSIS
+   - Key distributions.
+4. BIVARIATE AND MULTIVARIATE ANALYSIS
+   - The relationships that answer your questions.
+5. KEY INSIGHTS
+   - Five numbered findings, each backed by a chart and a number.
+6. RECOMMENDATIONS AND LIMITATIONS
+
+Export the report as HTML (File → Save and Export Notebook As → HTML). You will present it in 5 minutes.
+
