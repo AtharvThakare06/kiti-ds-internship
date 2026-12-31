@@ -1479,3 +1479,47 @@ Use this structure:
 
 Export the report as HTML (File → Save and Export Notebook As → HTML). You will present it in 5 minutes.
 
+# Day 19 : DS-M1-T19 – Descriptive Statistics
+
+Today's objective is to summarise data with the right measures of centre, spread and shape, and to understand what correlation can and cannot tell you.
+
+DATASET:
+Students Performance in Exams (Kaggle, 1,000 rows).
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Centre: mean (pulled by extreme values), median (robust), mode. For skewed data such as salaries or house prices, report the median.
+- Spread: range, variance, standard deviation, IQR, coefficient of variation (std ÷ mean).
+- Shape: skewness (above 0 = long right tail) and kurtosis (heavy tails).
+- Relationships: covariance, Pearson correlation r (linear), Spearman correlation (ranks, monotonic).
+- Correlation is not causation.
+- Example: df["math score"].agg(["mean", "median", "std", "skew", "kurt"])
+
+Please complete the following 7 tasks:
+
+1. Summary Table
+   - For each of the three score columns, compute: mean, median, mode, range, variance, standard deviation, IQR, coefficient of variation, skewness and kurtosis.
+   - Present them as one tidy table.
+
+2. Your Own Module
+   - Compute the same statistics for math score using your own stats_utils.py from Week 1.
+   - Confirm that the results match Pandas.
+
+3. Histograms
+   - Plot each score's histogram with lines for the mean and the median.
+   - Explain the skew you see.
+
+4. Group Comparison
+   - Compare scores by gender, test preparation course and lunch type.
+   - Which factor shows the biggest gap?
+
+5. Correlation
+   - Compute the Pearson and Spearman correlation matrices of the three scores.
+   - Show them as heatmaps.
+
+6. Correlation Limits
+   - Create a fake dataset where Pearson r ≈ 0 but there is an obvious relationship (for example y = x²).
+   - Plot it and explain why r misses it.
+
+7. Correlation vs Causation
+   - Write three examples of correlation without causation from everyday Indian life.
+   - Name the hidden third factor in each.
