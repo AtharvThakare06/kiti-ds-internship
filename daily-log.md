@@ -1523,3 +1523,50 @@ Please complete the following 7 tasks:
 7. Correlation vs Causation
    - Write three examples of correlation without causation from everyday Indian life.
    - Name the hidden third factor in each.
+
+# Day 20 : DS-M1-T20 – Probability & Distributions
+
+Today's objective is to reason about uncertainty with probability rules, recognise the common distributions, and see the Central Limit Theorem in action.
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Rules: P(A or B) = P(A) + P(B) − P(A and B). For independent events, P(A and B) = P(A) × P(B). Conditional probability: P(A | B) = P(A and B) ÷ P(B).
+- Bayes' theorem: P(A | B) = P(B | A) × P(A) ÷ P(B).
+- Distributions and SciPy:
+  - Binomial (successes in n trials) – stats.binom
+  - Poisson (events in a fixed interval) – stats.poisson
+  - Normal (measurements) – stats.norm
+  - Uniform – stats.uniform
+  - Exponential (time between events) – stats.expon
+- Central Limit Theorem: averages of large enough samples are approximately normal, whatever the shape of the original data.
+
+Please complete the following 6 exercises:
+
+1. Probability: By Hand, Then by Simulation
+   (a) The probability of at least one six in four rolls of a die.
+   (b) The probability that two people in a room of 30 share a birthday.
+   (c) A card puzzle of your own choice.
+   - Compare each exact answer with a simulation of 100,000 trials.
+
+2. Bayes' Theorem
+   - A disease affects 1% of people and a test is 95% accurate. What is the probability of having the disease after a positive result?
+   - Spam filter: 40% of email is spam. "free" appears in 60% of spam and 5% of normal mail. What is P(spam | "free")?
+
+3. Binomial
+   - A call centre converts 12% of calls. In 50 calls, what is the probability of exactly 5 sales? Of at least 10?
+   - Plot the PMF.
+
+4. Poisson
+   - A branch receives an average of 3 complaints a day. What is the probability of 0 complaints? Of more than 6?
+   - Plot the PMF.
+
+5. Normal
+   - Delivery times are N(35, 8²) minutes.
+   - What percentage of deliveries take longer than 50 minutes?
+   - What time is the 90th percentile?
+   - Show the 68–95–99.7 rule with shaded plots.
+
+6. Central Limit Theorem
+   - Draw 5,000 samples of size n = 2, 10 and 50 from a strongly skewed exponential distribution.
+   - Plot the distribution of the sample means for each n.
+   - Explain what changes.
+
