@@ -1570,3 +1570,53 @@ Please complete the following 6 exercises:
    - Plot the distribution of the sample means for each n.
    - Explain what changes.
 
+# Day 21 : DS-M1-T21 – Inferential Statistics & A/B Testing
+
+Today's objective is to use samples to draw conclusions about populations, and to decide whether a difference is real or due to chance.
+
+DATASET:
+Students Performance in Exams (same as Day 19), plus a simulated A/B test.
+
+CONCEPTS TO REVISE BEFORE STARTING:
+- Confidence interval: report it with every estimate, for example "conversion = 11.2% (95% CI 10.1–12.3%)".
+- Hypothesis testing in five steps:
+  1. State H0 (no effect) and H1 (there is an effect).
+  2. Choose the significance level α (usually 0.05).
+  3. Pick the test that fits the data.
+  4. Compute the test statistic and p-value.
+  5. If p < α, reject H0. Otherwise fail to reject. State the conclusion in business language.
+- Choosing a test:
+  - Two group means → Welch's t-test: stats.ttest_ind(a, b, equal_var=False)
+  - Before/after on the same people → paired t-test: stats.ttest_rel
+  - Three or more group means → one-way ANOVA: stats.f_oneway
+  - Two categorical variables → chi-square: stats.chi2_contingency
+  - Two proportions → z-test: statsmodels proportions_ztest
+- Type I error (false alarm) and Type II error (missed effect).
+- "Statistically significant" does not mean "important". Always report the effect size.
+
+Please complete the following 6 exercises:
+
+1. Confidence Intervals
+   - Compute the 95% CI of the mean math score by formula and by bootstrapping (2,000 resamples).
+   - Compare the two.
+
+2. t-test
+   - Do students who completed the test-preparation course score higher in math?
+   - Run Welch's t-test.
+   - Report t, p, the mean difference and Cohen's d, with a one-line conclusion.
+
+3. ANOVA
+   - Do math scores differ by parental level of education?
+
+4. Chi-Square
+   - Is lunch type independent of test preparation course?
+
+5. A/B Test Case
+   - Simulate an e-commerce experiment (use a seed): control conversion 10.0% with 8,000 users, variant 11.2% with 8,000 users.
+   - Test whether the variant is better.
+   - Compute the lift and its confidence interval.
+   - Write a 5-line recommendation to a product manager.
+
+6. The Peeking Problem
+   - Simulate 1,000 A/A tests (no real difference).
+   - Show that checking the p-value every day and stopping at the first p < 0.05 inflates false positives well above 5%.
